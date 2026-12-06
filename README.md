@@ -8,10 +8,10 @@ This is a Java project that increases an image's size using bilinear interpolati
 
 - The example in Main.java scales a png file called test_png_image.png by 2 and saves the result as output.png. 
 - It looks for the image in the folder you run the command from, so first copy the test image into the project folder. 
-- Open a terminal in the ImageScaling folder and run these commands:
-    1. cp bin/image/test_png_image.png .
-    2. javac -d bin src/imagescaler/*.java
-    3. java -cp bin imagescaler.Main
+- Open a terminal in the ImageScaling folder and run these commands in order:
+    - cp bin/image/test_png_image.png .
+    - javac -d bin src/imagescaler/*.java
+    - java -cp bin imagescaler.Main
 
 - (On Windows use copy instead of cp)
 - After it finishes you should see output.png in the same folder, which is the scaled image. 
